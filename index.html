@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.6.0/css/all.css">
+  <title>Christian Leocario — Web Resume</title>
+  <style>
+    :root{
+      --bg:#0b0f13;
+      --card:#0f1720;
+      --muted:#97a0ab;
+      --accent:#00d26a;
+      --glass: rgba(255,255,255,0.03);
+      --maxw: 980px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      background:linear-gradient(180deg,#061017 0%, #071018 50%, #061019 100%);
+      color:#e6eef3;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:28px;
+      line-height:1.45;
+    }
+    .wrap{width:100%;max-width:var(--maxw)}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:14px;
+      padding:28px;
+      display:grid;
+      grid-template-columns: 320px 1fr;
+      gap:24px;
+      box-shadow: 0 6px 30px rgba(0,0,0,0.7), inset 0 1px rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,255,255,0.03);
+    }
+
+    /* Left column */
+    .left{padding:6px 12px}
+    .photo{
+      width:100%;
+      height:260px;
+      background:linear-gradient(135deg,#0f1720,#071021);
+      border-radius:10px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.03);
+      margin-bottom:14px;
+    }
+    .photo img{width:100%;height:100%;object-fit:cover}
+    h1{margin:0;font-size:22px;letter-spacing:0.2px}
+    h2{margin:2px 0 12px;font-size:14px;color:var(--muted);font-weight:600}
+    .muted{color:var(--muted);font-size:13px}
+    .box{background:var(--glass);padding:12px;border-radius:10px;margin-bottom:12px;border:1px solid rgba(255,255,255,0.02)}
+    .contact-item{font-size:13px;margin:6px 0;display:flex; gap:10px; align-items:start}
+    .pill{display:inline-block;padding:6px 8px;border-radius:8px;background: rgba(0,0,0,0.25);font-weight:600;font-size:12px;color:var(--accent)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:8px;font-size:12px;color:var(--muted)}
+    .socials a{display:inline-block;margin-right:8px;color:var(--muted);font-size:13px;text-decoration:none}
+
+    /* Right column */
+    .right{padding:6px 6px 6px 12px}
+    .section{margin-bottom:18px}
+    .section h3{margin:0 0 10px 0;font-size:15px;color:#d6eef0;border-left:3px solid var(--accent);padding-left:10px;font-weight:700}
+    .objective{font-size:14px;color:#dfeff4}
+    .exp-item, .edu-item, .proj-item{margin-bottom:10px}
+    .row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+    .muted-sm{color:var(--muted);font-size:13px}
+    .badge{background:rgba(0,0,0,0.25);padding:4px 8px;border-radius:6px;font-size:12px;font-weight:600;color:var(--accent)}
+    .tech-list{display:flex;flex-wrap:wrap;gap:8px}
+    footer{margin-top:6px;font-size:12px;color:var(--muted);text-align:center;padding-top:8px;border-top:1px dashed rgba(255,255,255,0.02)}
+    
+    /* responsive */
+    @media (max-width:880px){
+      .card{grid-template-columns: 1fr; padding:18px}
+      .photo{height:200px}
+    }
+    /* print tweaks */
+    @media print{
+      body{background:white;color:black}
+      .card{box-shadow:none;border:0}
+      .pill{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="main">
+      <!-- LEFT -->
+      <aside class="left" aria-label="sidebar">
+        <div class="photo" title="Add your photo">
+          <img src="https://nchnnnn.github.io/My-CV/1x1.jpg" alt="Your photo">
+        </div>
+
+        <h1>Christian Leocario</h1>
+        <h2>B.S. Information Technology • Aspiring Cybersecurity Enthusiast</h2>
+
+        <div class="box">
+          <div class="pill">Open to Internship</div>
+          <p class="muted" style="margin-top:10px">About: I am currently studying at New Era University (BSIT). Passionate about web technologies, problem solving, and exploring cybersecurity fundamentals.</p>
+        </div>
+
+        <div class="box">
+          <h3 style="margin-top:0">Contact</h3>
+          <div class="contact-item"><strong class="muted-sm">Email</strong><span style="margin-left:auto">christian.leocario@neu.edu.ph</span></div>
+          <div class="contact-item"><strong class="muted-sm">Phone</strong><span style="margin-left:auto">(+63) 960-5041-633</span></div>
+          <div class="contact-item"><strong class="muted-sm">Address</strong><span style="margin-left:auto">0166 Orosco St., Mapulang Lupa, Valenzuela City</span></div>
+        </div>
+
+        <div class="box">
+          <h3 style="margin-top:0">Skills</h3>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Java</span>
+            <span class="skill">Python</span>
+            <span class="skill">MySQL</span>
+            <span class="skill">Networking basics</span>
+            <span class="skill">Nmap</span>
+            <span class="skill">Wireshark</span>
+          </div>
+        </div>
+
+
+
+        <div class="box">
+    <h3 style="margin-top:0">Social</h3>
+
+    <div class="links" style="display:flex; flex-wrap:wrap; gap:12px;">
+        
+        <a href="https://web.facebook.com/inchnn" target="_blank" rel="noopener" 
+           style="display:flex; align-items:center; gap:6px; text-decoration:none; color:var(--muted); font-size:13px;">
+            <i class="fa-brands fa-facebook"></i>
+            <span>Facebook</span>
+        </a>
+
+        <a href="https://www.instagram.com/i.nchnn/" target="_blank" rel="noopener"
+           style="display:flex; align-items:center; gap:6px; text-decoration:none; color:var(--muted); font-size:13px;">
+            <i class="fa-brands fa-square-instagram"></i>
+            <span>Instagram</span>
+        </a>
+
+        <a href="https://t.me/inchn" target="_blank" rel="noopener"
+           style="display:flex; align-items:center; gap:6px; text-decoration:none; color:var(--muted); font-size:13px;">
+            <i class="fa-brands fa-telegram"></i>
+            <span>Telegram</span>
+        </a>
+
+        <a href="https://github.com/nchnnnn" target="_blank" rel="noopener"
+           style="display:flex; align-items:center; gap:6px; text-decoration:none; color:var(--muted); font-size:13px;">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub</span>
+        </a>
+
+    </div>
+</div>
+
+
+      </aside>
+
+      <!-- RIGHT -->
+      <main class="right">
+        <section class="section">
+          <h3>Professional Objective</h3>
+          <p class="objective">Seeking an entry-level role or internship in Cybersecurity where I can apply fundamental skills in network monitoring, vulnerability assessment, and secure coding while learning from experienced security engineers.</p>
+        </section>
+
+        <section class="section">
+          <h3>Experience & Projects</h3>
+
+          <div class="proj-item">
+            <div class="row">
+              <div>
+                <strong>Personal Web Portfolio</strong>
+                <div class="muted-sm">HTML/CSS/JavaScript — Personal project</div>
+              </div>
+              <div class="badge">2024</div>
+            </div>
+            <p class="muted" style="margin:6px 0 0">Built a responsive website to showcase projects and learning notes. Practiced secure input handling and basic hardening for static sites.</p>
+          </div>
+
+          <div class="proj-item">
+            <div class="row">
+              <div>
+                <strong>Student Information System</strong>
+                <div class="muted-sm">MySQL, PHP — Academic</div>
+              </div>
+              <div class="badge">2024</div>
+            </div>
+            <p class="muted" style="margin:6px 0 0">Created CRUD system for managing student records. Implemented basic validation and learned about SQL injection risks (and mitigation).</p>
+          </div>
+
+          <div class="proj-item">
+            <div class="row">
+              <div>
+                <strong>Network Simulation / Packet Lab</strong>
+                <div class="muted-sm">Packet Tracer — Lab exercise</div>
+              </div>
+              <div class="badge">2023</div>
+            </div>
+            <p class="muted" style="margin:6px 0 0">Configured routing and tested connectivity; practiced capturing traffic with Wireshark for analysis.</p>
+          </div>
+
+        </section>
+
+        <section class="section">
+          <h3>Education</h3>
+          <div class="edu-item">
+            <div class="row">
+              <div>
+                <strong>New Era University</strong>
+                <div class="muted-sm">Bachelor of Science in Information Technology</div>
+              </div>
+              <div class="muted-sm">2024 – Present</div>
+            </div>
+          </div>
+
+          <div class="edu-item">
+            <div class="row">
+              <div>
+                <strong>Electron College of Technical Education</strong>
+                <div class="muted-sm">Senior High School</div>
+              </div>
+              <div class="muted-sm">2022 – 2024</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3>Certifications & Training (suggested)</h3>
+          <ul style="margin:8px 0 0 18px;color:var(--muted)">
+            <li>Basic Networking Workshop — (2023)</li>
+            <li>Intro to Web Development Bootcamp — (2023)</li>
+            <li>Intro to Cybersecurity — (2024)</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h3>Additional</h3>
+          <p class="muted">Languages: English, Filipino • Interests: Digital, threat analysis, secure coding.</p>
+        </section>
+
+        
+
+      </main>
+    </div>
+  </div>
+</body>
+</html>
